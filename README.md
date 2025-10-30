@@ -2,9 +2,10 @@ Student Management System
 
 A Modern ASP.NET Core MVC Web Application for Efficient Student Record Management
 
-Name: Krish Vimalbhai Maisuria
-Enrollment No.: 202303103510303
-Division: 5B
+Name: Meet Jitsh Patel
+Enrollment No.: 202303103510386
+Division: 5D
+Branch : CSE AI-ML
 
 Overview
 
